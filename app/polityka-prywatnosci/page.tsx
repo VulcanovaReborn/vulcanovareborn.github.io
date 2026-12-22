@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 
 export const metadata: Metadata = {
   title: "Polityka prywatności",
@@ -18,6 +19,11 @@ export const metadata: Metadata = {
 export default function PrivacyPolicy() {
   return (
     <main className="flex-grow px-5 py-10 md:px-10">
+      <Script
+        src="https://wielkosc.naplet.ovh/script.js"
+        data-website-id="bf78a87c-ff35-4054-950d-1d821ec6b84f"
+        strategy="afterInteractive"
+      />
       <article className="mx-auto max-w-3xl space-y-6">
         <h1 className="text-4xl font-bold">Polityka prywatności</h1>
         <p>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Script from "next/script";
 import screenshot from "../public/screenshot.png";
 import discord from "../public/discord.svg";
 import mailIcon from "../public/mail-outline.svg";
@@ -50,6 +51,11 @@ const structuredData = {
 export default function Home() {
   return (
     <div>
+      <Script
+        src="https://wielkosc.naplet.ovh/script.js"
+        data-website-id="bf78a87c-ff35-4054-950d-1d821ec6b84f"
+        strategy="afterInteractive"
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
