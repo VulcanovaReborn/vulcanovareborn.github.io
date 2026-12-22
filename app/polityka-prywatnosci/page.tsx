@@ -1,7 +1,18 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Polityka prywatności | Vulcanova Reborn",
+  title: "Polityka prywatności",
+  description:
+    "Zasady przetwarzania i ochrony danych osobowych w aplikacji Vulcanova Reborn.",
+  alternates: {
+    canonical: "/polityka-prywatnosci",
+  },
+  openGraph: {
+    title: "Polityka prywatności | Vulcanova Reborn",
+    description:
+      "Zasady przetwarzania i ochrony danych osobowych w aplikacji Vulcanova Reborn.",
+    url: "/polityka-prywatnosci",
+  },
 };
 
 export default function PrivacyPolicy() {

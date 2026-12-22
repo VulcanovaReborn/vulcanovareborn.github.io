@@ -35,14 +35,16 @@ const NavBar = () => {
     >
       <div className="p-5 md:px-10">
         <div className="flex items-center">
-          <Image
-            src="vulcanova.svg"
-            alt=""
-            height="42"
-            width="42"
-            className="rounded-lg shadow-logoShadow shadow-primary/10"
-          />
-          <p className="font-bold ml-4">Vulcanova Reborn</p>
+          <Link href="/" className="flex items-center">
+            <Image
+              src="vulcanova.svg"
+              alt="Logo Vulcanova Reborn"
+              height="42"
+              width="42"
+              className="rounded-lg shadow-logoShadow shadow-primary/10"
+            />
+            <span className="font-bold ml-4">Vulcanova Reborn</span>
+          </Link>
           <Link
             href="/polityka-prywatnosci"
             className="ml-auto text-[#3F0000] hover:underline"

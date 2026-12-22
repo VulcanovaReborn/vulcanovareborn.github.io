@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import screenshot from "../public/screenshot.png";
 import discord from "../public/discord.svg";
@@ -5,9 +6,54 @@ import mailIcon from "../public/mail-outline.svg";
 import lineOrnaments from "../public/lines-ornament.svg";
 import triangleOrnaments from "../public/triangles-ornament.svg";
 
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://vulcanovareborn.github.io/#website",
+      url: "https://vulcanovareborn.github.io/",
+      name: "Vulcanova Reborn",
+      description:
+        "Fork nieoficjalnej otwartoźródłowej aplikacji dla dzienników elektronicznych",
+      inLanguage: "pl-PL",
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://vulcanovareborn.github.io/#app",
+      name: "Vulcanova Reborn",
+      description:
+        "Fork nieoficjalnej otwartoźródłowej aplikacji dla dzienników elektronicznych",
+      url: "https://vulcanovareborn.github.io/",
+      applicationCategory: "EducationalApplication",
+      operatingSystem: "Mobile",
+      inLanguage: "pl-PL",
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "PLN",
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "Podziemna Organizacja Wulkaniczna",
+      },
+    },
+  ],
+};
+
 export default function Home() {
   return (
     <div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
       <main className="flex flex-grow items-center flex-col-reverse md:flex-row justify-center min-h-screen p-5 md:p-10">
         <div className="md:w-1/2 w-full">
           <div className="space-y-9 relative text-center md:text-left">
@@ -53,7 +99,7 @@ export default function Home() {
         <div className="md:w-1/2 w-full relative">
           <Image
             src={screenshot}
-            alt=""
+            alt="Zrzut ekranu aplikacji mobilnej Vulcanova Reborn"
             className="transform rotate-12 md:max-w-[400px] max-w-[200px] mx-auto"
           />
         </div>
