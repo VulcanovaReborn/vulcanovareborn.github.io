@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const NavBar = () => {
@@ -42,6 +43,12 @@ const NavBar = () => {
             className="rounded-lg shadow-logoShadow shadow-primary/10"
           />
           <p className="font-bold ml-4">Vulcanova Reborn</p>
+          <Link
+            href="/polityka-prywatnosci"
+            className="ml-auto text-[#3F0000] hover:underline"
+          >
+            Polityka prywatności
+          </Link>
         </div>
       </div>
     </nav>

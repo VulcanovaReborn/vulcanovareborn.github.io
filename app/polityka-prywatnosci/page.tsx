@@ -1,0 +1,60 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Polityka prywatności | Vulcanova Reborn",
+};
+
+export default function PrivacyPolicy() {
+  return (
+    <main className="flex-grow px-5 py-10 md:px-10">
+      <article className="mx-auto max-w-3xl space-y-6">
+        <h1 className="text-4xl font-bold">Polityka prywatności</h1>
+        <p>
+          Niniejsza Polityka Prywatności określa sposób zbierania, przetwarzania
+          i przechowywania danych osobowych koniecznych do realizacji usług
+          świadczonych za pośrednictwem aplikacji mobilnej Vulcanova Reborn (zwanej
+          dalej „Aplikacją”).
+        </p>
+        <ol className="list-decimal space-y-4 pl-6">
+          <li>
+            <p>Aplikacja umożliwia odczyt danych z dzienników:</p>
+            <ol className="list-[lower-alpha] space-y-1 pl-6 pt-1">
+              <li>Vulcan UONET+,</li>
+              <li>Librus Synergia,</li>
+              <li>EduVulcan,</li>
+            </ol>
+          </li>
+          <li>
+            Dane zebrane z dzienników są przechowywane lokalnie na urządzeniu
+            użytkownika.
+          </li>
+          <li>
+            <p>
+              W celach diagnostycznych oraz statystycznych Aplikacja zbiera za
+              pomocą usługi AppCenter firmy Microsoft dane takie jak:
+            </p>
+            <ol className="list-[lower-alpha] space-y-1 pl-6 pt-1">
+              <li>raporty błędów,</li>
+              <li>anonimowe statystyki sesji użytkownika.</li>
+            </ol>
+          </li>
+          <li>
+            Polityka Prywatności może w przyszłości ulegać zmianie, o czym
+            użytkownicy Aplikacji zostaną poinformowani w Aplikacji. Ostatnia
+            zmiana: 01.01.2027 r.
+          </li>
+          <li>
+            Wszelkie pytania oraz wątpliwości odnośnie Polityki Prywatności
+            należy kierować na adres e-mail{" "}
+            <a
+              className="text-primary hover:underline"
+              href="mailto:kontakt@czyvulcanapojebalo.pl"
+            >
+              kontakt@czyvulcanapojebalo.pl
+            </a>
+          </li>
+        </ol>
+      </article>
+    </main>
+  );
+}
