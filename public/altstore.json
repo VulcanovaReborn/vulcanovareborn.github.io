@@ -30,8 +30,8 @@
           "buildVersion": "1",
           "date": "2026-12-29",
           "localizedDescription": "Pierwsze wydanie w AltStore.",
-          "downloadURL": "https://github.com/VulcanovaReborn/VulcanovaReborn/releases/download/v1.0.0/Vulcanova.Reborn.ipa",
-          "size": 55251604,
+          "downloadURL": "https://github.com/VulcanovaReborn/VulcanovaReborn/releases/download/1.0.0/Vulcanova.Reborn.ipa",
+          "size": 55220184,
           "minOSVersion": "15.0"
         }
       ],
