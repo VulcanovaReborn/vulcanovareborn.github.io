@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://vulcanovareborn.github.io/sitemap.xml",
-    host: "https://vulcanovareborn.github.io",
+    sitemap: "https://vulcanova.cvp.ovh/sitemap.xml",
+    host: "https://vulcanova.cvp.ovh",
   };
 }

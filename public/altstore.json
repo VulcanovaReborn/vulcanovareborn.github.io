@@ -1,0 +1,49 @@
+{
+  "name": "Vulcanova Reborn",
+  "subtitle": "Nieoficjalna aplikacja do dzienników elektronicznych",
+  "description": "Oficjalne źródło aplikacji Vulcanova Reborn, tworzonej przez Podziemną Organizację Wulkaniczną.",
+  "iconURL": "https://vulcanova.cvp.ovh/altstore-icon.png",
+  "website": "https://vulcanova.cvp.ovh",
+  "tintColor": "#3F0000",
+  "featuredApps": ["io.github.vulcanova.reborn"],
+  "apps": [
+    {
+      "name": "Vulcanova Reborn",
+      "bundleIdentifier": "io.github.vulcanova.reborn",
+      "developerName": "Podziemna Organizacja Wulkaniczna",
+      "subtitle": "Nieoficjalna aplikacja do dzienników elektronicznych",
+      "localizedDescription": "Oceny, plan lekcji, frekwencja i wiadomości z dziennika elektronicznego w jednej aplikacji, bez opłat i subskrypcji.\n\n• plan dnia, ostatnie oceny, sprawdziany i zadania domowe na ekranie głównym\n• średnie i symulator ocen\n• plan lekcji ze zmianami i eksportem do PDF\n• informacja, ile lekcji możesz jeszcze opuścić\n• usprawiedliwianie nieobecności\n• własne sprawdziany i zadania domowe\n• wiele kont, także z różnych dzienników\n• jasny i ciemny motyw\n\nDostępność części funkcji zależy od dziennika. Aplikacja nie jest powiązana z producentami dzienników elektronicznych ani przez nich wspierana.\n\nPolityka prywatności: https://vulcanova.cvp.ovh/polityka-prywatnosci",
+      "iconURL": "https://vulcanova.cvp.ovh/altstore-icon.png",
+      "tintColor": "#3F0000",
+      "category": "utilities",
+      "screenshots": [
+        { "imageURL": "https://vulcanova.cvp.ovh/screenshot.png", "width": 1080, "height": 1920 },
+        { "imageURL": "https://vulcanova.cvp.ovh/obecnosc.png", "width": 1080, "height": 1920 },
+        { "imageURL": "https://vulcanova.cvp.ovh/symulator-ocen.png", "width": 1080, "height": 1920 },
+        { "imageURL": "https://vulcanova.cvp.ovh/wlasnywpis.png", "width": 1080, "height": 1920 },
+        { "imageURL": "https://vulcanova.cvp.ovh/eksport-planu.png", "width": 1080, "height": 1920 },
+        { "imageURL": "https://vulcanova.cvp.ovh/usprawiedliwianie.png", "width": 1080, "height": 1920 }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-29",
+          "localizedDescription": "Pierwsze wydanie w AltStore.",
+          "downloadURL": "https://github.com/VulcanovaReborn/VulcanovaReborn/releases/download/v1.0.0/Vulcanova.Reborn.ipa",
+          "size": 55251604,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Skanowanie kodu QR",
+          "NSPhotoLibraryAddUsageDescription": "Zapisywanie udostępnianych ocen i uwag jako zdjęć",
+          "NSPhotoLibraryUsageDescription": "Wybór zdjęcia profilowego"
+        }
+      }
+    }
+  ],
+  "news": []
+}

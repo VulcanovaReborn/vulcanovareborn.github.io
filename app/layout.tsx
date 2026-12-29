@@ -5,7 +5,7 @@ import NavBar from "@/components/NavBar";
 
 const inter = Inter({ subsets: ["latin"] });
 
-const siteUrl = "https://vulcanovareborn.github.io";
+const siteUrl = "https://vulcanova.cvp.ovh";
 const siteName = "Vulcanova Reborn";
 const siteDescription =
   "Fork nieoficjalnej otwartoźródłowej aplikacji dla dzienników elektronicznych";
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     "Vulcan UONET+",
     "Librus Synergia",
     "EduVulcan",
+    "EduVulcan hack",
     "aplikacja mobilna",
     "open source",
     "e-dziennik",
@@ -53,9 +54,9 @@ export const metadata: Metadata = {
     description: siteDescription,
     images: [
       {
-        url: "/icon.svg",
-        width: 1024,
-        height: 1024,
+        url: "/icon-512.png",
+        width: 512,
+        height: 512,
         alt: "Logo Vulcanova Reborn",
       },
     ],
@@ -64,7 +65,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Vulcanova Reborn – otwartoźródłowy klient dzienników elektronicznych",
     description: siteDescription,
-    images: ["/icon.svg"],
+    images: ["/icon-512.png"],
   },
   robots: {
     index: true,
